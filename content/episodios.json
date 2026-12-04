@@ -1,5 +1,8 @@
 {
   "_LEEME": "Datos editoriales por episodio (clave = id del video de YouTube). title: título limpio para el sitio; slug: URL nueva (la antigua redirige sola); topics: temas que se suman a los de YouTube; description: meta descripción de hasta 155 caracteres; guests: invitados. Si un episodio no aparece aquí, se usa el título de YouTube sin el código.",
+  "DB5d_N4_RXE": {"topics": ["inteligencia artificial", "negocios", "experiencia de cliente"], "title": "La IA tendrá daños colaterales: ¿cómo enfrentarlos? Con Marcos Astudillo", "slug": "la-ia-tendra-danos-colaterales-marcos-astudillo",
+    "description": "Marcos Astudillo, cofundador de Thinkr, explica cómo preparar empresas, equipos y clientes para la IA: si tu empresa no cambia primero, la IA tampoco.",
+    "guests": [{"name": "Marcos Astudillo", "role": "Cofundador de Thinkr"}]},
   "wYvn_DWpl18": {"topics": ["tecnología"], "title": "Hackeando la música con inteligencia artificial", "slug": "hackeando-la-musica-con-inteligencia-artificial",
     "description": "Cómo la inteligencia artificial está cambiando la industria musical: Flow GPT, canciones creadas con IA y qué significa para artistas y productores."},
   "4cBSKxJolHc": {"title": "De la perseverancia y la innovación a los viajes espaciales", "slug": "perseverancia-innovacion-viajes-espaciales",
