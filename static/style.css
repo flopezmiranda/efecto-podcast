@@ -415,3 +415,5 @@ main { padding-top: 40px; padding-bottom: 72px; min-height: 60vh; }
 .platform:hover { transform: translateY(-2px); }
 .platform-yt:hover { border-color: #FF0000; }
 .platform-sp:hover { border-color: #1ED760; }
+.certificate { max-width: 640px; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 20px 50px -25px rgba(0,0,0,.8); background: #fff; }
+.legal a { color: inherit; }
