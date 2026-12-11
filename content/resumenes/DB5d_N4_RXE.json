@@ -1,0 +1,48 @@
+{
+  "resumen": [
+    "Este episodio abre la cuarta temporada de Efecto Podcast. Felipe López Miranda conversa con Marcos Astudillo, cofundador de Thinkr junto a Rodrigo Orellana, sobre qué significa realmente que una empresa adopte la inteligencia artificial, cómo cambia el trabajo comercial y por qué la IA traerá daños colaterales que conviene anticipar. Marcos repasa una trayectoria en industrias muy distintas: el estudio de cine de Fox, MetLife, Finning (el mayor distribuidor de Caterpillar en el mundo), Colgram durante la pandemia e Inchcape, donde pasó de un cargo regional a uno global liderando proyectos de digitalización.",
+    "La primera pregunta de fondo es si tiene sentido sumar costos de IA, como licencias, tokens e infraestructura, y mantener el mismo equipo con los mismos roles. Marcos plantea que hay que revisar las descripciones de cargo, no necesariamente para sacar gente, sino para entender cómo cambia el trabajo: antes la planificación y la implementación tomaban poco tiempo y la ejecución mucho; con agentes, la ejecución se acelera cientos de veces y planificar pasa a ser lo más demandante, lo que exige perfiles distintos.",
+    "Luego distingue tres niveles de adopción: personal, de equipo y de organización. En los dos primeros se gana eficiencia automatizando tareas y mapeando procesos. En el tercero el desafío es de gestión del cambio, cultura y gobernanza, porque cada área se va a comoditizar con agentes y plataformas especializadas, y lo único que diferenciará a una empresa será el conocimiento transversal que conecta sus áreas. Usa la analogía del entrenador de fútbol que detecta a dos jugadores que no se dan pases, algo mucho más difícil de ver entre gerencias con historia política.",
+    "La conversación aborda también la idea de que cada trabajador llevará su propio portafolio de herramientas y agentes de un empleo a otro, y el impacto en el área comercial. Marcos advierte que, por primera vez, las grandes tecnológicas empiezan a controlar la conversación de venta con el cliente final: un asistente como ChatGPT, Claude o Gemini puede comparar alternativas, manejar objeciones y recomendar una compra sin que la marca se entere de que hubo un interesado. Por eso propone trasladar al mundo comercial la lógica de medios propios, pagados y ganados, y anticipa la convivencia entre un gerente comercial tradicional y un nuevo rol comercial basado en agentes.",
+    "Sobre los datos, Marcos afirma que sin data no hay inteligencia artificial y cuenta cómo una crítica interna de un ingeniero que trabajó en Amazon y luego en Google, publicada por error, reveló una decisión de Jeff Bezos: obligar a que todas las áreas expusieran su información mediante servicios compartidos. Esa disciplina terminó dando origen a Amazon Web Services. La lección es que cada área tiene información valiosa y que no habilitarla en tiempos de IA deja plata sobre la mesa.",
+    "Hacia el cierre, Marcos explica que las empresas contratan personas para resolver problemáticas, como ocurrió con los ascensoristas, y que la fuerza laboral se reinventará con curvas de aprendizaje que implican un duelo por dejar de hacer las cosas como antes. Compara la IA con el automóvil: sus riesgos son reales, pero la sociedad aprendió a mitigarlos en lugar de renunciar a él. También comenta la tesis de empresas de dos o tres personas apoyadas en agentes y concluye que convivirán con organizaciones grandes, donde el humano en el proceso seguirá siendo clave."
+  ],
+  "ideas_clave": [
+    "Sumar costos de IA manteniendo el mismo equipo y los mismos roles obliga a revisar las descripciones de cargo, no necesariamente para despedir, sino para redefinir cómo se trabaja.",
+    "Con agentes de IA la ejecución se acelera enormemente y la planificación pasa a ser la etapa que más tiempo y criterio exige, lo que requiere perfiles distintos.",
+    "La adopción de IA tiene tres niveles: personal, de equipo y de organización; el último es sobre todo un desafío de gestión del cambio, cultura y gobernanza.",
+    "La IA va a comoditizar lo que ocurre dentro de cada área, por lo que la ventaja de una empresa estará en el conocimiento transversal que conecta a sus equipos.",
+    "Los asistentes de IA empiezan a manejar la conversación de venta con el cliente final, por lo que las marcas deben pensar en medios propios, pagados y ganados también en lo comercial.",
+    "Sin datos disponibles no hay inteligencia artificial útil: Amazon obligó a sus áreas a compartir información mediante servicios internos y de ahí nació Amazon Web Services.",
+    "La IA tendrá daños colaterales, como los tuvo el automóvil; la respuesta no es detenerla, sino entender y mitigar sus riesgos."
+  ],
+  "citas": [
+    {"texto": "lo que va a ocurrir dentro de cada una de las áreas se va a comoditizar.", "autor": "Marcos Astudillo"},
+    {"texto": "Efectivamente, sin data no hay inteligencia artificial.", "autor": "Marcos Astudillo"},
+    {"texto": "Las empresas contratan personas porque tienen problemáticas que no logran resolver.", "autor": "Marcos Astudillo"},
+    {"texto": "Yo creo que se viene un mundo en el cual personas y agentes van a interactuar de forma indistinta.", "autor": "Marcos Astudillo"},
+    {"texto": "la visión al final del día de nosotros es preparar a personas y organizaciones para el futuro del trabajo.", "autor": "Marcos Astudillo"}
+  ],
+  "preguntas": [
+    {
+      "q": "¿Qué significa que una empresa adopte la inteligencia artificial?",
+      "a": "Según Marcos Astudillo en Efecto Podcast, la adopción ocurre en tres niveles: personal, cuando cada persona automatiza sus tareas; de equipo, cuando se mapean procesos y se redefinen roles; y de organización, donde el desafío principal es la gestión del cambio, la cultura y la gobernanza, para que las áreas compartan conocimiento y generen valor en conjunto."
+    },
+    {
+      "q": "¿Hay que cambiar las descripciones de cargo al implementar IA?",
+      "a": "En Efecto Podcast, Marcos Astudillo plantea que sí conviene revisarlas: si una empresa suma licencias, tokens e infraestructura de IA pero mantiene el mismo equipo con los mismos roles, debe preguntarse cómo cambió el trabajo. Con agentes, la ejecución se acelera y la planificación toma más tiempo, lo que requiere perfiles distintos, no necesariamente menos personas."
+    },
+    {
+      "q": "¿Cómo afecta la inteligencia artificial a las ventas?",
+      "a": "Como se explica en Efecto Podcast, por primera vez asistentes como ChatGPT, Claude o Gemini pueden acompañar todo el proceso de compra: comparar alternativas, responder objeciones y recomendar un producto sin que la marca sepa que hubo un interesado. Por eso las empresas deberán trabajar medios propios, pagados y ganados también en el ámbito comercial, como antes ocurrió con el marketing digital."
+    },
+    {
+      "q": "¿Qué tiene que ver Amazon Web Services con los datos de una empresa?",
+      "a": "En Efecto Podcast, Marcos Astudillo cuenta que Jeff Bezos obligó a todas las áreas de Amazon a comunicarse y exponer su información mediante servicios compartidos. Esa disciplina interna permitió luego ofrecer esa capacidad a terceros y dio origen a Amazon Web Services. La lección es que sin datos disponibles no hay inteligencia artificial útil."
+    },
+    {
+      "q": "¿Cuáles son los daños colaterales de la inteligencia artificial?",
+      "a": "Marcos Astudillo explica en Efecto Podcast que, igual que el automóvil trajo accidentes y la sociedad igual lo adoptó, la IA tendrá costos que todavía no se conocen del todo, como la desaparición de trabajos. La propuesta es entender y mitigar esos riesgos, asumir curvas de aprendizaje y prepararse para nuevas problemáticas y empleos, en lugar de intentar detenerla."
+    }
+  ]
+}
